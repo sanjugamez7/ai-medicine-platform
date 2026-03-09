@@ -1,0 +1,47 @@
+{
+  "medicines": {
+    "paracetamol": {
+      "available_at": [
+        { "pharmacy": "CityCare Pharmacy", "city": "Bengaluru", "stock": "In Stock" },
+        { "pharmacy": "MediPlus", "city": "Bengaluru", "stock": "Low Stock" }
+      ]
+    },
+    "amoxicillin": {
+      "available_at": [
+        { "pharmacy": "HealthFirst Pharmacy", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "azithromycin": {
+      "available_at": [
+        { "pharmacy": "Apollo Partner Pharmacy", "city": "Bengaluru", "stock": "In Stock" },
+        { "pharmacy": "CityCare Pharmacy", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "cetirizine": {
+      "available_at": [
+        { "pharmacy": "MediPlus", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "metformin": {
+      "available_at": [
+        { "pharmacy": "HealthFirst Pharmacy", "city": "Bengaluru", "stock": "In Stock" },
+        { "pharmacy": "LifeAid Pharmacy", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "atorvastatin": {
+      "available_at": [
+        { "pharmacy": "LifeAid Pharmacy", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "omeprazole": {
+      "available_at": [
+        { "pharmacy": "CityCare Pharmacy", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    },
+    "pantoprazole": {
+      "available_at": [
+        { "pharmacy": "MediPlus", "city": "Bengaluru", "stock": "In Stock" }
+      ]
+    }
+  }
+}
